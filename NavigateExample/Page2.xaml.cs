@@ -7,8 +7,8 @@ public partial class Page2 : ContentPage
 		InitializeComponent();
 	}
 
-    private async void btnClose_Clicked(object sender, EventArgs e)
+    private async void OnBackToHome(object sender, EventArgs e)
     {
-        await Navigation.PopAsync();
+        await Shell.Current.GoToAsync("//home");
     }
 }

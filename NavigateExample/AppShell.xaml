@@ -6,14 +6,11 @@
     xmlns:local="clr-namespace:NavigateExample"
     Title="NavigateExample">
 
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+    <ShellContent Title="Home"
+                      Route="home"
+                      ContentTemplate="{DataTemplate local:MainPage}" />
 
-
-    <!-- דף נוסף -->
-    <ShellContent 
-        Title="Second"
-        ContentTemplate="{DataTemplate local:Page2}" />
+    <ShellContent Title="Second"
+                      Route="second"
+                      ContentTemplate="{DataTemplate local:Page2}" />
 </Shell>
