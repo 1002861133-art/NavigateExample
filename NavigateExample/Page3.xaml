@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NavigateExample.Page3"
+             Title="Page3"
+             BackgroundColor="#FFF8E1">
+    <Grid RowDefinitions="*,auto,*">
+        <!-- Header -->
+        <StackLayout Grid.Row="0" Padding="20" VerticalOptions="End">
+            <Label Text="⭐ Third Page"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   TextColor="#333333" />
+            <Label Text="This is the second tab page. You can go back using the button."
+                   FontSize="16"
+                   TextColor="#666666"
+                   Margin="0,10,0,0" />
+        </StackLayout>
+
+        <!-- Button -->
+        <StackLayout Grid.Row="1" Padding="20" VerticalOptions="Center">
+            <Button Text="Back to Home Tab"
+                    FontSize="18"
+                    BackgroundColor="#2196F3"
+                    TextColor="White"
+                    CornerRadius="12"
+                    HeightRequest="50"
+                    Clicked="OnBackToHome" />
+        </StackLayout>
+
+        <!-- Footer -->
+        <StackLayout Grid.Row="2" VerticalOptions="Start" Padding="20">
+            <Label Text="Demo App – Shell Tabs Example"
+                   FontSize="12"
+                   HorizontalOptions="Center"
+                   TextColor="#999999" />
+        </StackLayout>
+    </Grid>
+</ContentPage>

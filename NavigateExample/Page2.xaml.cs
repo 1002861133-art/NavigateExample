@@ -7,6 +7,11 @@ public partial class Page2 : ContentPage
 		InitializeComponent();
 	}
 
+    private async void GotoPage3(object sender, EventArgs e)
+    {
+        await Shell.Current.GoToAsync("third");
+    }
+
     private async void OnBackToHome(object sender, EventArgs e)
     {
         await Shell.Current.GoToAsync("//home");

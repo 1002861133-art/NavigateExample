@@ -16,9 +16,21 @@
                    TextColor="#666666"
                    Margin="0,10,0,0" />
         </StackLayout>
-
+        
         <!-- Button -->
         <StackLayout Grid.Row="1" Padding="20" VerticalOptions="Center">
+            <Button Text="Go to 3rd page"
+                    FontSize="18"
+                    BackgroundColor="DimGrey"
+                    TextColor="White"
+                    CornerRadius="12"
+                    HeightRequest="50"
+                    Clicked="GotoPage3" />
+        </StackLayout>
+
+        
+        <!-- Button -->
+        <StackLayout Grid.Row="2" VerticalOptions="Center">
             <Button Text="Back to Home Tab"
                     FontSize="18"
                     BackgroundColor="#2196F3"

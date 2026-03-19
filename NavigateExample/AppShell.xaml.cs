@@ -5,6 +5,10 @@
         public AppShell()
         {
             InitializeComponent();
+
+
+            // Register a route for a page NOT shown in TabBar or Flyout
+            Routing.RegisterRoute("third", typeof(Page3));
         }
     }
 }
