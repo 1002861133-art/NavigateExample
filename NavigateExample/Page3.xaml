@@ -7,7 +7,8 @@
     <Grid RowDefinitions="*,auto,*">
         <!-- Header -->
         <StackLayout Grid.Row="0" Padding="20" VerticalOptions="End">
-            <Label Text="⭐ Third Page"
+            <Label x:Name="lblTitle"
+                   Text="⭐ Third Page"
                    FontSize="32"
                    FontAttributes="Bold"
                    TextColor="#333333" />
